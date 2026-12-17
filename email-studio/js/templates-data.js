@@ -9,17 +9,24 @@ window.SUNDARBANS_STUDIO_DATA = {
     "institution": "IIT Madras BS Degree",
     "motto": "Learn · Grow · Lead",
     "tagline": "Every message deserves a thoughtful design.",
-    "total_templates": 176,
+    "total_templates": 182,
     "total_categories": 13,
     "featured_count": 13
   },
   "categories": [
     {
+      "slug": "events",
+      "name": "Events & Gatherings",
+      "icon": "calendar",
+      "description": "House competitions, cultural nights, open mics, and meetups",
+      "count": 63
+    },
+    {
       "slug": "invitations",
       "name": "Invitations & Drives",
       "icon": "envelope",
       "description": "Guest speakers, wellness sessions, and recruitment invites",
-      "count": 23
+      "count": 25
     },
     {
       "slug": "sessions",
@@ -27,13 +34,6 @@ window.SUNDARBANS_STUDIO_DATA = {
       "icon": "book-open",
       "description": "Cybersecurity track, exam revisions, and skill-building bootcamps",
       "count": 19
-    },
-    {
-      "slug": "events",
-      "name": "Events & Gatherings",
-      "icon": "calendar",
-      "description": "House competitions, cultural nights, open mics, and meetups",
-      "count": 59
     },
     {
       "slug": "Signatures",
@@ -107,6 +107,153 @@ window.SUNDARBANS_STUDIO_DATA = {
     }
   ],
   "templates": [
+    {
+      "id": "pragati-maidan-meetup",
+      "title": "Pragati Maidan Meetup · 14 Dec 2026 · Sundarbans House",
+      "category": "events",
+      "subcategory": null,
+      "description": "Sundarbans House · Sorry for the short notice. The Pragati Maidan Meetup on Monday, 14 Dec now starts at 4:00 PM (earlier 12:00 PM).",
+      "file": "../events/pragati-maidan-meetup.html",
+      "raw_path": "events/pragati-maidan-meetup.html",
+      "filesize_bytes": 23426,
+      "filesize_formatted": "22.9 KB",
+      "date": "2026-12-14",
+      "date_formatted": "14 Dec 2026",
+      "timestamp": 1797191902,
+      "header_pattern": "Pattern E (Admit Pass)",
+      "theme": "Light Theme",
+      "keywords": [
+        "events",
+        "pragati maidan meetup",
+        "pragati maidan meetup · 14 dec 2026 · sundarbans house"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bgmi-game-night",
+      "title": "BGMI Game Night · 15 December, 7:30 PM · Sundarbans House",
+      "category": "events",
+      "subcategory": null,
+      "description": "Custom PVP lobbies open at 7:30 PM. Register on the Lounge and join Google Meet for room details.",
+      "file": "../events/bgmi-game-night.html",
+      "raw_path": "events/bgmi-game-night.html",
+      "filesize_bytes": 22709,
+      "filesize_formatted": "22.2 KB",
+      "date": "2026-12-14",
+      "date_formatted": "14 Dec 2026",
+      "timestamp": 1797191693,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Dark Theme",
+      "keywords": [
+        "battlegrounds",
+        "bgmi",
+        "bgmi game night",
+        "bgmi game night · 15 december, 7:30 pm · sundarbans house",
+        "esports",
+        "events",
+        "gaming",
+        "tournament"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bgmi-game-night-live-now",
+      "title": "LIVE NOW · BGMI Game Night · Join or Spectate on Google Meet",
+      "category": "events",
+      "subcategory": null,
+      "description": "BGMI Game Night is live now on Google Meet. Missed registration? Jump in and watch the matches live.",
+      "file": "../events/bgmi-game-night-live-now.html",
+      "raw_path": "events/bgmi-game-night-live-now.html",
+      "filesize_bytes": 19778,
+      "filesize_formatted": "19.3 KB",
+      "date": "2026-12-14",
+      "date_formatted": "14 Dec 2026",
+      "timestamp": 1797191572,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Dark Theme",
+      "keywords": [
+        "battlegrounds",
+        "bgmi",
+        "bgmi game night live now",
+        "esports",
+        "events",
+        "gaming",
+        "live now · bgmi game night · join or spectate on google meet",
+        "tournament"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bgmi-game-night-reminder",
+      "title": "Tonight at 7:30 PM · BGMI Game Night · Sundarbans House",
+      "category": "events",
+      "subcategory": null,
+      "description": "BGMI Game Night goes live tonight at 7:30 PM. Register on the Lounge and join Google Meet for room IDs.",
+      "file": "../events/bgmi-game-night-reminder.html",
+      "raw_path": "events/bgmi-game-night-reminder.html",
+      "filesize_bytes": 22343,
+      "filesize_formatted": "21.8 KB",
+      "date": "2026-12-14",
+      "date_formatted": "14 Dec 2026",
+      "timestamp": 1797191394,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Dark Theme",
+      "keywords": [
+        "battlegrounds",
+        "bgmi",
+        "bgmi game night reminder",
+        "esports",
+        "events",
+        "gaming",
+        "tonight at 7:30 pm · bgmi game night · sundarbans house",
+        "tournament"
+      ],
+      "featured": false
+    },
+    {
+      "id": "out-of-syllabus-neeraja-raj-thank-you",
+      "title": "Thank You · Out of Syllabus · Sundarbans House",
+      "category": "invitations",
+      "subcategory": null,
+      "description": "Thank you, Neeraja Raj, for joining Out of Syllabus and sharing your insights with our student community at Sundarbans House, IIT Madras ...",
+      "file": "../invitations/out-of-syllabus-neeraja-raj-thank-you.html",
+      "raw_path": "invitations/out-of-syllabus-neeraja-raj-thank-you.html",
+      "filesize_bytes": 18807,
+      "filesize_formatted": "18.4 KB",
+      "date": "2026-12-13",
+      "date_formatted": "13 Dec 2026",
+      "timestamp": 1797183802,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Light Theme",
+      "keywords": [
+        "invitations",
+        "out of syllabus neeraja raj thank you",
+        "thank you · out of syllabus · sundarbans house"
+      ],
+      "featured": false
+    },
+    {
+      "id": "out-of-syllabus-bhavya-gandhi",
+      "title": "Out of Syllabus with Bhavya Gandhi · Sundarbans House, IIT Mad...",
+      "category": "invitations",
+      "subcategory": null,
+      "description": "Sundarbans House formally invites Bhavya Gandhi to Out of Syllabus · IIT Madras BS Degree community conversation.",
+      "file": "../invitations/out-of-syllabus-bhavya-gandhi.html",
+      "raw_path": "invitations/out-of-syllabus-bhavya-gandhi.html",
+      "filesize_bytes": 28494,
+      "filesize_formatted": "27.8 KB",
+      "date": "2026-12-12",
+      "date_formatted": "12 Dec 2026",
+      "timestamp": 1797099721,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Light Theme",
+      "keywords": [
+        "invitations",
+        "out of syllabus bhavya gandhi",
+        "out of syllabus with bhavya gandhi · sundarbans house, iit mad..."
+      ],
+      "featured": false
+    },
     {
       "id": "out-of-syllabus-professor-kim-thank-you",
       "title": "Thank You · Out of Syllabus · Sundarbans House",
