@@ -584,6 +584,10 @@ body { height: 100% !important; margin: 0 !important; padding: 0 !important; wid
    - *Fix:* Explicitly declare inline `background-color` and `color` on every container/cell, set `<meta name="darkreader-lock" content="true">`, `<meta name="color-scheme" content="only light">`, and `<meta name="supported-color-schemes" content="light only">` in `<head>`, and add `class="darkreader-ignore outer-bg-lock light-bg-lock"` and `data-ogsc="" data-ogsc-font="" data-ogsb="#..."` across tags.
 5. **Small Touch Targets & Unreadable Typography on Mobile**:
    - *Fix:* Enforce the default mobile typography scale (Section 8) and button dimensions with the `.btn-table`, `.btn-td`, and `.cta-btn` pattern (`padding:16px 42px; font-size:15.5px` desktop; `padding:18px 16px !important; font-size:16px !important; width:100% !important;` on mobile).
+6. **Gmail Paste Removes `<style>`** (this rule wins over any media-query pattern in this file):
+   - *Fix:* Pasting into Gmail deletes `<style>` and every `@media` rule. For mail sent that way, build a single-column layout with inline styles that works on a phone with `<style>` deleted. Use transparent PNGs on public HTTPS links, and dark buttons with bright text.
+7. **Sending Without a Phone Test**:
+   - *Fix:* Before any group send, send the mail to yourself and check it in the Gmail app on a phone, in light and dark mode. Follow the steps in `docs/lessons.md`, and add new mistakes there.
 
 ---
 
@@ -614,6 +618,8 @@ Email template - Sundarbans/
 │   ├── admit-pass.html
 │   ├── house-digest.html
 │   └── live-alert.html
+├── docs/
+│   └── lessons.md              # Past sending mistakes and the pre-send phone test
 ├── email-studio/               # Preview website assets (CSS, JS, template index)
 ├── index.html                  # Email Studio entry page
 └── scratch/                    # Temporary helper scripts & scratch data
@@ -836,3 +842,4 @@ Set the three lock colours in the section 5 stylesheet to match the pattern, bot
 5. Contrast still 4.5:1 if any colour changed.
 6. Checked at 375px in the Email Studio (Mobile view).
 7. Saved in the right category folder with a lowercase hyphenated name, then `python email-studio/generate_data.py` run so the studio picks it up.
+8. Tested in the Gmail app on a phone, in light and dark mode, before the group send (`docs/lessons.md`).
