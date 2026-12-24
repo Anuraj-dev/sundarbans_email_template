@@ -8,6 +8,9 @@ This document specifies the single source of truth for generating, styling, and 
 > [!NOTE]
 > **Single Source of Truth**: This file merges all email design standards, HTML table architecture, responsive media query frameworks, header/footer patterns, content tone rules, and UI/UX Designer intelligence into one master specification, including the seven-pattern design library in section 12. It supersedes any standalone `design-standards.md`.
 
+> [!IMPORTANT]
+> **Making or changing a mail that will be sent from Gmail?** Read `docs/mail-playbook.md` first. It has the working steps, layout, copy rules and links, and it wins where this file differs.
+
 ---
 
 ## 1. Core Naming & Branding Directives
@@ -22,7 +25,7 @@ This document specifies the single source of truth for generating, styling, and 
 - **Write in a natural, human tone** — never use ChatGPT-style generic enthusiasm ("Get ready to...", "Join us for an unforgettable...", "We're thrilled to announce..."). Write as a real person speaking in a campus email.
 - **Avoid AI-sounding phrases** — no "dive into", "embark on", "unlock your potential", "seamless experience", "game-changer", "revolutionize". Use direct, clear language.
 - **No em dashes (`—` or `&mdash;`) for content separation** — use **middots (`&middot;`)** or **bullet points** instead. Em dashes read as robotic and visually heavy in email layouts.
-- **Email Subject Lines (Plain-Text Rule)**: Email subject lines and `<title>` tags do NOT parse HTML entities. Always use the literal Unicode middot character (`·`) in subject lines and subject option comments — never use `&middot;` in subjects, as email clients render it as raw code.
+- **Email Subject Lines (Plain-Text Rule)**: Write mail sent by the Web Admin with one continuous subject phrase and no separators (`docs/mail-playbook.md`). For other mail: Email subject lines and `<title>` tags do NOT parse HTML entities. Always use the literal Unicode middot character (`·`) in subject lines and subject option comments — never use `&middot;` in subjects, as email clients render it as raw code.
 - **Short sentences** — read every line aloud before finalizing.
 
 ---
@@ -619,8 +622,11 @@ Email template - Sundarbans/
 │   ├── house-digest.html
 │   └── live-alert.html
 ├── docs/
+│   ├── mail-playbook.md        # How to make a Gmail-ready mail, start to finish
 │   └── lessons.md              # Past sending mistakes and the pre-send phone test
 ├── email-studio/               # Preview website assets (CSS, JS, template index)
+├── scripts/
+│   └── copy-mail.py            # Checks a mail and copies it for pasting into Gmail
 ├── index.html                  # Email Studio entry page
 └── scratch/                    # Temporary helper scripts & scratch data
 ```
