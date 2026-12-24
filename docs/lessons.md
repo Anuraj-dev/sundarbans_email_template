@@ -17,6 +17,7 @@ Mistakes that reached real inboxes, and the rule each one gave us. Newest first.
 **Caught before sending:**
 
 - Images used local paths (`../assets/...`) and did not load in Gmail. Use public HTTPS links, pinned to a commit when they come from jsDelivr.
+- Never embed images in the pasted HTML as `data:` URIs. Gmail turns them into attachments (seen in the test of the debate mail, 2026-12-24).
 - The `<title>` text appeared at the top of the pasted mail. Leave `<head>` and the hidden preheader out of the copy you paste.
 
 **Also missed:** the subject and heading said "Cultural" but the button said "Culturals". Compare names across the subject, headings and buttons.
