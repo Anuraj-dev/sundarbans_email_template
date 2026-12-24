@@ -9,7 +9,7 @@ window.SUNDARBANS_STUDIO_DATA = {
     "institution": "IIT Madras BS Degree",
     "motto": "Learn · Grow · Lead",
     "tagline": "Every message deserves a thoughtful design.",
-    "total_templates": 184,
+    "total_templates": 185,
     "total_categories": 13,
     "featured_count": 13
   },
@@ -19,7 +19,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "name": "Events & Gatherings",
       "icon": "calendar",
       "description": "House competitions, cultural nights, open mics, and meetups",
-      "count": 64
+      "count": 65
     },
     {
       "slug": "general",
@@ -107,6 +107,28 @@ window.SUNDARBANS_STUDIO_DATA = {
     }
   ],
   "templates": [
+    {
+      "id": "debate-competition-live-now",
+      "title": "The Debate Competition is now live",
+      "category": "events",
+      "subcategory": null,
+      "description": "The Debate Competition presented by the Sundarbans Cultural Community started at 7:00 PM.",
+      "file": "../events/debate-competition-live-now.html",
+      "raw_path": "events/debate-competition-live-now.html",
+      "filesize_bytes": 10179,
+      "filesize_formatted": "9.9 KB",
+      "date": "2026-12-24",
+      "date_formatted": "24 Dec 2026",
+      "timestamp": 1798096121,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Dark Theme",
+      "keywords": [
+        "debate competition live now",
+        "events",
+        "the debate competition is now live"
+      ],
+      "featured": false
+    },
     {
       "id": "debate-competition",
       "title": "Debate Competition today · Register by 5 PM · Sundarbans House",
