@@ -8,6 +8,9 @@ This document specifies the single source of truth for generating, styling, and 
 > [!NOTE]
 > **Single Source of Truth**: This file merges all email design standards, HTML table architecture, responsive media query frameworks, header/footer patterns, content tone rules, and UI/UX Designer intelligence into one master specification, including the seven-pattern design library in section 12. It supersedes any standalone `design-standards.md`.
 
+> [!IMPORTANT]
+> **Making or changing a mail that will be sent from Gmail?** Read `docs/mail-playbook.md` first. It has the working steps, layout, copy rules and links, and it wins where this file differs.
+
 ---
 
 ## 1. Core Naming & Branding Directives
@@ -22,7 +25,7 @@ This document specifies the single source of truth for generating, styling, and 
 - **Write in a natural, human tone** — never use ChatGPT-style generic enthusiasm ("Get ready to...", "Join us for an unforgettable...", "We're thrilled to announce..."). Write as a real person speaking in a campus email.
 - **Avoid AI-sounding phrases** — no "dive into", "embark on", "unlock your potential", "seamless experience", "game-changer", "revolutionize". Use direct, clear language.
 - **No em dashes (`—` or `&mdash;`) for content separation** — use **middots (`&middot;`)** or **bullet points** instead. Em dashes read as robotic and visually heavy in email layouts.
-- **Email Subject Lines (Plain-Text Rule)**: Email subject lines and `<title>` tags do NOT parse HTML entities. Always use the literal Unicode middot character (`·`) in subject lines and subject option comments — never use `&middot;` in subjects, as email clients render it as raw code.
+- **Email Subject Lines (Plain-Text Rule)**: Write mail sent by the Web Admin with one continuous subject phrase and no separators (`docs/mail-playbook.md`). For other mail: Email subject lines and `<title>` tags do NOT parse HTML entities. Always use the literal Unicode middot character (`·`) in subject lines and subject option comments — never use `&middot;` in subjects, as email clients render it as raw code.
 - **Short sentences** — read every line aloud before finalizing.
 
 ---
@@ -584,6 +587,10 @@ body { height: 100% !important; margin: 0 !important; padding: 0 !important; wid
    - *Fix:* Explicitly declare inline `background-color` and `color` on every container/cell, set `<meta name="darkreader-lock" content="true">`, `<meta name="color-scheme" content="only light">`, and `<meta name="supported-color-schemes" content="light only">` in `<head>`, and add `class="darkreader-ignore outer-bg-lock light-bg-lock"` and `data-ogsc="" data-ogsc-font="" data-ogsb="#..."` across tags.
 5. **Small Touch Targets & Unreadable Typography on Mobile**:
    - *Fix:* Enforce the default mobile typography scale (Section 8) and button dimensions with the `.btn-table`, `.btn-td`, and `.cta-btn` pattern (`padding:16px 42px; font-size:15.5px` desktop; `padding:18px 16px !important; font-size:16px !important; width:100% !important;` on mobile).
+6. **Gmail Paste Removes `<style>`** (this rule wins over any media-query pattern in this file):
+   - *Fix:* Pasting into Gmail deletes `<style>` and every `@media` rule. For mail sent that way, build a single-column layout with inline styles that works on a phone with `<style>` deleted. Use transparent PNGs on public HTTPS links, and dark buttons with bright text.
+7. **Sending Without a Phone Test**:
+   - *Fix:* Before any group send, send the mail to yourself and check it in the Gmail app on a phone, in light and dark mode. Follow the steps in `docs/lessons.md`, and add new mistakes there.
 
 ---
 
@@ -614,7 +621,12 @@ Email template - Sundarbans/
 │   ├── admit-pass.html
 │   ├── house-digest.html
 │   └── live-alert.html
+├── docs/
+│   ├── mail-playbook.md        # How to make a Gmail-ready mail, start to finish
+│   └── lessons.md              # Past sending mistakes and the pre-send phone test
 ├── email-studio/               # Preview website assets (CSS, JS, template index)
+├── scripts/
+│   └── copy-mail.py            # Checks a mail and copies it for pasting into Gmail
 ├── index.html                  # Email Studio entry page
 └── scratch/                    # Temporary helper scripts & scratch data
 ```
@@ -836,3 +848,4 @@ Set the three lock colours in the section 5 stylesheet to match the pattern, bot
 5. Contrast still 4.5:1 if any colour changed.
 6. Checked at 375px in the Email Studio (Mobile view).
 7. Saved in the right category folder with a lowercase hyphenated name, then `python email-studio/generate_data.py` run so the studio picks it up.
+8. Tested in the Gmail app on a phone, in light and dark mode, before the group send (`docs/lessons.md`).
