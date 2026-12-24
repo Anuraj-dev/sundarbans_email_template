@@ -115,11 +115,11 @@ window.SUNDARBANS_STUDIO_DATA = {
       "description": "Registration is open. Tomorrow at 7:30 PM with 3 Normal Mode and 1 Crazy Mode segments.",
       "file": "../events/free-fire-game-night.html",
       "raw_path": "events/free-fire-game-night.html",
-      "filesize_bytes": 12908,
+      "filesize_bytes": 12912,
       "filesize_formatted": "12.6 KB",
       "date": "2026-12-25",
       "date_formatted": "25 Dec 2026",
-      "timestamp": 1798137857,
+      "timestamp": 1798138013,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
