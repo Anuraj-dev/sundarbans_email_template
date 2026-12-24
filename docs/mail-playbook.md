@@ -3,7 +3,7 @@
 How to make a house mail that Anuraj (Web Admin) pastes into Gmail and sends to the group.
 Based on the debate mails of 24 December 2026. Past failures and the pre-send phone test are in `lessons.md`.
 
-**Reference mails**, on branch `feat/events-debate-competition` until it is merged:
+**Reference mails:**
 
 - `events/debate-competition.html` · registration mail
 - `events/debate-competition-live-now.html` · live mail
