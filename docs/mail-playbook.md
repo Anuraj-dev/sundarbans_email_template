@@ -7,6 +7,7 @@ Based on the debate mails of 24 December 2026. Past failures and the pre-send ph
 
 - `events/debate-competition.html` · registration mail
 - `events/debate-competition-live-now.html` · live mail
+- `events/free-fire-game-night.html` · the compact footer that every new mail uses
 
 Start an event mail from the matching one. It already works with `<style>` removed, which the `design-library/` files do not.
 
@@ -36,10 +37,17 @@ One column, 560px wide at most, tables with inline styles, in this order:
 5. "Dear Students," and one or two short paragraphs (16.5px)
 6. Registration mail only: two rows, "Register by" and "Debate begins"
 7. One full-width button. Registration mail only: one line under it about signing in. In a live mail that opens Meet, the button stands alone
-8. Closing line and signature: Anuraj Jit Saikia · Web Admin · Sundarbans House
-9. Social icons, motto, bottom image band
+8. Closing line
+9. **Compact footer**, then the bottom image band
 
 Say each fact once near the button. Anuraj removed the "Status" and "Started" rows from the live mail because they repeated the text, and the written-out Meet link because the button already opens it.
+
+**Compact footer.** Anuraj asked for this on all future mails, because the stacked, centred footer in the debate mails was too big. Copy the `FOOTER` block from `events/free-fire-game-night.html` and change only the colours:
+
+- A thin line on top, then one row with two columns, side by side on phones too
+- Left: "Warm regards,", name (17px serif bold), role in small accent capitals, "IIT Madras BS Degree", motto in small accent capitals
+- Right: four 18px social icons in one row, with "© 2026 Sundarbans House" under them
+- Signer: whoever sends the mail. For Anuraj that is Web Admin · Sundarbans House
 
 **Debate colours:** page `#0B0605`, mail `#170B09`, headings `#FBEFDC`, body `#EBDCC8`, small text `#CDB59C`, gold `#EDBE72`, button `#8F1D1B` with `#FFF3DF` text and a `#D9A45B` border. Every text pair is above 8:1.
 
