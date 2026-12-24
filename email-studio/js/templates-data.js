@@ -109,23 +109,23 @@ window.SUNDARBANS_STUDIO_DATA = {
   "templates": [
     {
       "id": "free-fire-game-night",
-      "title": "Register for Free Fire Game Night on Saturday 26 December",
+      "title": "Merry Christmas and join us for Free Fire Game Night tomorrow",
       "category": "events",
       "subcategory": null,
-      "description": "Starts at 7:30 PM with 3 Normal Mode and 1 Crazy Mode segments, plus a live stream.",
+      "description": "Registrations are open. Starts at 7:30 PM with 3 Normal Mode and 1 Crazy Mode segments, plus a live stream.",
       "file": "../events/free-fire-game-night.html",
       "raw_path": "events/free-fire-game-night.html",
-      "filesize_bytes": 12768,
-      "filesize_formatted": "12.5 KB",
-      "date": "2026-12-24",
-      "date_formatted": "24 Dec 2026",
-      "timestamp": 1798137461,
+      "filesize_bytes": 12983,
+      "filesize_formatted": "12.7 KB",
+      "date": "2026-12-25",
+      "date_formatted": "25 Dec 2026",
+      "timestamp": 1798137556,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
         "events",
         "free fire game night",
-        "register for free fire game night on saturday 26 december"
+        "merry christmas and join us for free fire game night tomorrow"
       ],
       "featured": false
     },
