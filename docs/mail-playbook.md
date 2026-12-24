@@ -35,11 +35,11 @@ One column, 560px wide at most, tables with inline styles, in this order:
 4. Small emblem and a serif headline (34px)
 5. "Dear Students," and one or two short paragraphs (16.5px)
 6. Registration mail only: two rows, "Register by" and "Debate begins"
-7. One full-width button, then one line about signing in
+7. One full-width button. Registration mail only: one line under it about signing in. In a live mail that opens Meet, the button stands alone
 8. Closing line and signature: Anuraj Jit Saikia · Web Admin · Sundarbans House
 9. Social icons, motto, bottom image band
 
-Say each fact once near the button. Anuraj removed the "Status" and "Started" rows from the live mail because they repeated the text.
+Say each fact once near the button. Anuraj removed the "Status" and "Started" rows from the live mail because they repeated the text, and the written-out Meet link because the button already opens it.
 
 **Debate colours:** page `#0B0605`, mail `#170B09`, headings `#FBEFDC`, body `#EBDCC8`, small text `#CDB59C`, gold `#EDBE72`, button `#8F1D1B` with `#FFF3DF` text and a `#D9A45B` border. Every text pair is above 8:1.
 
