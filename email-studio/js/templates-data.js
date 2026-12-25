@@ -9,11 +9,18 @@ window.SUNDARBANS_STUDIO_DATA = {
     "institution": "IIT Madras BS Degree",
     "motto": "Learn · Grow · Lead",
     "tagline": "Every message deserves a thoughtful design.",
-    "total_templates": 187,
+    "total_templates": 189,
     "total_categories": 13,
     "featured_count": 13
   },
   "categories": [
+    {
+      "slug": "team-onboarding",
+      "name": "Team Onboarding",
+      "icon": "users",
+      "description": "POR appointments, executive councils, and core team handbooks",
+      "count": 15
+    },
     {
       "slug": "events",
       "name": "Events & Gatherings",
@@ -55,13 +62,6 @@ window.SUNDARBANS_STUDIO_DATA = {
       "icon": "layers",
       "description": "Reference layouts (Patterns C to G) for starting new emails",
       "count": 4
-    },
-    {
-      "slug": "team-onboarding",
-      "name": "Team Onboarding",
-      "icon": "users",
-      "description": "POR appointments, executive councils, and core team handbooks",
-      "count": 13
     },
     {
       "slug": "certificates",
@@ -108,6 +108,62 @@ window.SUNDARBANS_STUDIO_DATA = {
   ],
   "templates": [
     {
+      "id": "pr-core-team",
+      "title": "Welcome to the Public Relations Team",
+      "category": "team-onboarding",
+      "subcategory": null,
+      "description": "Here is what your role at Sundarbans House looks like for Term 2026–27.",
+      "file": "../team-onboarding/pr-core-team.html",
+      "raw_path": "team-onboarding/pr-core-team.html",
+      "filesize_bytes": 13296,
+      "filesize_formatted": "13.0 KB",
+      "date": "2026-12-25",
+      "date_formatted": "25 Dec 2026",
+      "timestamp": 1798178735,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Light Theme",
+      "keywords": [
+        "core",
+        "head",
+        "lead",
+        "onboarding",
+        "pr core team",
+        "recruitment",
+        "team",
+        "team-onboarding",
+        "welcome to the public relations team"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pr-cohead",
+      "title": "Welcome as Public Relations Co-head",
+      "category": "team-onboarding",
+      "subcategory": null,
+      "description": "Here is what leading the team at Sundarbans House looks like for Term 2026–27.",
+      "file": "../team-onboarding/pr-cohead.html",
+      "raw_path": "team-onboarding/pr-cohead.html",
+      "filesize_bytes": 13395,
+      "filesize_formatted": "13.1 KB",
+      "date": "2026-12-25",
+      "date_formatted": "25 Dec 2026",
+      "timestamp": 1798178735,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Light Theme",
+      "keywords": [
+        "core",
+        "head",
+        "lead",
+        "onboarding",
+        "pr cohead",
+        "recruitment",
+        "team",
+        "team-onboarding",
+        "welcome as public relations co-head"
+      ],
+      "featured": false
+    },
+    {
       "id": "free-fire-game-night",
       "title": "Christmas today and Free Fire Game Night tomorrow",
       "category": "events",
@@ -119,7 +175,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.5 KB",
       "date": "2026-12-25",
       "date_formatted": "25 Dec 2026",
-      "timestamp": 1798138349,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -141,7 +197,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "9.6 KB",
       "date": "2026-12-24",
       "date_formatted": "24 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -163,7 +219,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.6 KB",
       "date": "2026-12-24",
       "date_formatted": "24 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -185,7 +241,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "28.6 KB",
       "date": "2026-12-22",
       "date_formatted": "22 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -213,7 +269,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "42.2 KB",
       "date": "2026-12-19",
       "date_formatted": "19 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -235,7 +291,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "21.8 KB",
       "date": "2026-12-17",
       "date_formatted": "17 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -262,7 +318,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.4 KB",
       "date": "2026-12-17",
       "date_formatted": "17 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -284,7 +340,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.9 KB",
       "date": "2026-12-17",
       "date_formatted": "17 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern E (Admit Pass)",
       "theme": "Light Theme",
       "keywords": [
@@ -306,7 +362,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.8 KB",
       "date": "2026-12-17",
       "date_formatted": "17 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -328,7 +384,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "19.3 KB",
       "date": "2026-12-17",
       "date_formatted": "17 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -355,7 +411,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.2 KB",
       "date": "2026-12-17",
       "date_formatted": "17 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -382,7 +438,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.5 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -404,7 +460,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.3 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -438,7 +494,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "19.2 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -460,7 +516,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "21.9 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -482,7 +538,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "31.5 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -504,7 +560,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.7 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -538,7 +594,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.9 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -565,7 +621,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern C (Midnight Editorial)",
       "theme": "Dark Theme",
       "keywords": [
@@ -592,7 +648,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "38.8 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -614,7 +670,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "37.9 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -636,7 +692,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "19.8 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -658,7 +714,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.3 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -680,7 +736,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "32.7 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -702,7 +758,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.5 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -729,7 +785,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.3 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern G (Live Alert)",
       "theme": "Dark Theme",
       "keywords": [
@@ -756,7 +812,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "34.9 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -778,7 +834,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "19.0 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -800,7 +856,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.6 KB",
       "date": "2026-12-10",
       "date_formatted": "10 Dec 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -822,7 +878,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.3 KB",
       "date": "2026-11-19",
       "date_formatted": "19 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -844,7 +900,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "23.9 KB",
       "date": "2026-11-19",
       "date_formatted": "19 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -866,7 +922,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "43.9 KB",
       "date": "2026-11-19",
       "date_formatted": "19 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -893,7 +949,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "45.0 KB",
       "date": "2026-11-19",
       "date_formatted": "19 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -915,7 +971,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.3 KB",
       "date": "2026-11-19",
       "date_formatted": "19 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -937,7 +993,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "5.7 KB",
       "date": "2026-11-19",
       "date_formatted": "19 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -959,7 +1015,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.9 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern F (House Digest)",
       "theme": "Light Theme",
       "keywords": [
@@ -981,7 +1037,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.3 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern G (Live Alert)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1003,7 +1059,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "51.3 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1031,7 +1087,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "46.0 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1053,7 +1109,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "23.3 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern C (Midnight Editorial)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1075,7 +1131,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "23.0 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern E (Admit Pass)",
       "theme": "Light Theme",
       "keywords": [
@@ -1097,7 +1153,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "34.5 KB",
       "date": "2026-11-03",
       "date_formatted": "03 Nov 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1125,7 +1181,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "31.8 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1147,7 +1203,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "42.5 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1169,7 +1225,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "40.2 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -1191,7 +1247,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "34.7 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1213,7 +1269,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "38.2 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1241,7 +1297,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.3 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1269,7 +1325,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.3 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1297,7 +1353,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.3 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1325,7 +1381,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "42.9 KB",
       "date": "2026-10-24",
       "date_formatted": "24 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1347,7 +1403,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "30.4 KB",
       "date": "2026-10-07",
       "date_formatted": "07 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1369,7 +1425,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-10-07",
       "date_formatted": "07 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1391,7 +1447,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "33.0 KB",
       "date": "2026-10-07",
       "date_formatted": "07 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1420,7 +1476,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "31.5 KB",
       "date": "2026-10-07",
       "date_formatted": "07 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1442,7 +1498,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "44.3 KB",
       "date": "2026-10-07",
       "date_formatted": "07 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1471,7 +1527,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.9 KB",
       "date": "2026-10-07",
       "date_formatted": "07 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1499,7 +1555,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "40.4 KB",
       "date": "2026-10-02",
       "date_formatted": "02 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1528,7 +1584,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "28.4 KB",
       "date": "2026-10-02",
       "date_formatted": "02 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1557,7 +1613,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "15.5 KB",
       "date": "2026-10-02",
       "date_formatted": "02 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1591,7 +1647,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "25.1 KB",
       "date": "2026-10-02",
       "date_formatted": "02 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1620,7 +1676,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "31.6 KB",
       "date": "2026-10-02",
       "date_formatted": "02 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1653,7 +1709,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "15.5 KB",
       "date": "2026-10-02",
       "date_formatted": "02 Oct 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1682,7 +1738,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "42.9 KB",
       "date": "2026-09-19",
       "date_formatted": "19 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern B (8 Houses Collective)",
       "theme": "Light Theme",
       "keywords": [
@@ -1704,7 +1760,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "6.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -1730,7 +1786,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "32.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -1758,7 +1814,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "13.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -1780,7 +1836,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -1808,7 +1864,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "30.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -1836,7 +1892,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "9.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -1858,7 +1914,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -1880,7 +1936,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.8 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -1902,7 +1958,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "99.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -1924,7 +1980,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -1959,7 +2015,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -1991,7 +2047,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -2022,7 +2078,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "23.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2054,7 +2110,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2076,7 +2132,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -2098,7 +2154,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.8 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2120,7 +2176,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2141,7 +2197,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "38.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -2166,7 +2222,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -2191,7 +2247,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2213,7 +2269,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2235,7 +2291,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2257,7 +2313,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "10.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2279,7 +2335,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2301,7 +2357,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "17.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2323,7 +2379,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2345,7 +2401,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2367,7 +2423,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2394,7 +2450,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2421,7 +2477,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "29.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -2449,7 +2505,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "16.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2475,7 +2531,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -2503,7 +2559,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "38.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -2525,7 +2581,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "19.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2557,7 +2613,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "37.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -2582,7 +2638,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "31.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -2604,7 +2660,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2626,7 +2682,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2648,7 +2704,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "17.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -2676,7 +2732,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2702,7 +2758,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2724,7 +2780,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2746,7 +2802,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "13.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2768,7 +2824,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -2794,7 +2850,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2820,7 +2876,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Cosmic / Glow",
       "keywords": [
@@ -2846,7 +2902,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Ember / Warm",
       "keywords": [
@@ -2872,7 +2928,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Aurora / Emerald",
       "keywords": [
@@ -2898,7 +2954,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "32.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2920,7 +2976,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2945,7 +3001,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2967,7 +3023,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "9.8 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -2989,7 +3045,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "36.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -3011,7 +3067,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "23.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3037,7 +3093,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3064,7 +3120,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3091,7 +3147,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3118,7 +3174,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3145,7 +3201,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "29.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3173,7 +3229,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3200,7 +3256,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "30.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3226,7 +3282,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "35.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3253,7 +3309,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "41.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3280,7 +3336,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "35.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3307,7 +3363,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3334,7 +3390,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3361,7 +3417,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3388,7 +3444,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3415,7 +3471,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3442,7 +3498,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3469,7 +3525,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3496,7 +3552,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3523,7 +3579,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "33.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3550,7 +3606,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "28.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3576,7 +3632,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3598,7 +3654,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3620,7 +3676,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3642,7 +3698,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3664,7 +3720,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3686,7 +3742,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3708,7 +3764,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "26.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3730,7 +3786,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "13.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3752,7 +3808,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "27.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -3774,7 +3830,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "14.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -3796,7 +3852,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -3821,7 +3877,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "52.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -3843,7 +3899,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "33.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -3865,7 +3921,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "20.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -3886,7 +3942,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "9.3 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -3908,7 +3964,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "7.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3930,7 +3986,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -3955,7 +4011,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "31.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -3977,7 +4033,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "36.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4005,7 +4061,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "36.4 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4033,7 +4089,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "36.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4061,7 +4117,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "22.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4083,7 +4139,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4105,7 +4161,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "19.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4129,7 +4185,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "15.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4154,7 +4210,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "10.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4181,7 +4237,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "13.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4208,7 +4264,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4235,7 +4291,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4262,7 +4318,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4289,7 +4345,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "10.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4316,7 +4372,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4337,7 +4393,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "15.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4359,7 +4415,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "23.8 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4386,7 +4442,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "45.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -4414,7 +4470,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "25.9 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Cyberpunk / Special",
       "keywords": [
@@ -4447,7 +4503,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "25.2 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -4475,7 +4531,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "25.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -4503,7 +4559,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "25.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Dark Theme",
       "keywords": [
@@ -4531,7 +4587,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "25.8 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -4559,7 +4615,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "24.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -4587,7 +4643,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "17.0 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4615,7 +4671,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "41.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4643,7 +4699,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "11.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4665,7 +4721,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "8.7 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4687,7 +4743,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
@@ -4714,7 +4770,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "33.5 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Pattern A (Sundarbans Letterhead)",
       "theme": "Light Theme",
       "keywords": [
@@ -4736,7 +4792,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "12.6 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Light Theme",
       "keywords": [
@@ -4758,7 +4814,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "filesize_formatted": "18.1 KB",
       "date": "2026-09-18",
       "date_formatted": "18 Sep 2026",
-      "timestamp": 1798098060,
+      "timestamp": 1798178552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
