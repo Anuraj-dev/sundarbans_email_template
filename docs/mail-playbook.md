@@ -32,7 +32,7 @@ He gives the poster and the PR text. The PR text is the only source of facts. Ch
 One column, 560px wide at most, tables with inline styles, in this order:
 
 1. Top image band, edge to edge
-2. Logo, "Sundarbans House", "IIT Madras BS Degree"
+2. Round logo (`assets/sundarbans-logo-round.png`, 64px), "Sundarbans House", "IIT Madras BS Degree". The black circle is part of the image, so dark mode cannot recolour it
 3. **Poster, edge to edge.** Anuraj wants the poster first, in live mails too
 4. Small emblem and a serif headline (34px)
 5. "Dear Students," and one or two short paragraphs (16.5px)
