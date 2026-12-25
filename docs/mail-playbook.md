@@ -7,7 +7,7 @@ Based on the debate mails of 24 December 2026. Past failures and the pre-send ph
 
 - `events/debate-competition.html` · registration mail
 - `events/debate-competition-live-now.html` · live mail
-- `team-onboarding/pr-core-team.html` and `team-onboarding/pr-cohead.html` · personal welcome mails, light theme, signed by the Web Admin. Fill the name and group link when copying: `python3 scripts/copy-mail.py team-onboarding/pr-core-team.html NAME="..." WHATSAPP_LINK=https://...`. Student emails and group links stay out of this public repo
+- `team-onboarding/pr-core-team.html` and `team-onboarding/pr-cohead.html` · personal welcome mails, light theme, signed by the Web Admin. Fill the name when copying: `python3 scripts/copy-mail.py team-onboarding/pr-core-team.html NAME="..."`. The button opens a personal welcome gift in the Lounge, so add the person to `welcome_gifts` (SundarbansWeb) first. Student emails and group links stay out of this public repo
 - `events/free-fire-game-night.html` · the compact footer that every new mail uses
 
 Start an event mail from the matching one. It already works with `<style>` removed, which the `design-library/` files do not.

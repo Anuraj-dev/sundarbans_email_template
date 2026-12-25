@@ -3,7 +3,7 @@
 
     python3 scripts/copy-mail.py events/some-mail.html           # check, then copy
     python3 scripts/copy-mail.py events/some-mail.html --check   # check only
-    python3 scripts/copy-mail.py team-onboarding/pr-core-team.html NAME="Asha Rao" WHATSAPP_LINK=https://...
+    python3 scripts/copy-mail.py team-onboarding/pr-core-team.html NAME="Asha Rao"
 
 KEY=value fills {{KEY}} in the mail. A mail with an unfilled {{KEY}} is not copied.
 
