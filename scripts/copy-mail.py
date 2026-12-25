@@ -3,25 +3,34 @@
 
     python3 scripts/copy-mail.py events/some-mail.html           # check, then copy
     python3 scripts/copy-mail.py events/some-mail.html --check   # check only
+    python3 scripts/copy-mail.py team-onboarding/pr-core-team.html NAME="Asha Rao" WHATSAPP_LINK=https://...
+
+KEY=value fills {{KEY}} in the mail. A mail with an unfilled {{KEY}} is not copied.
 
 Keeps only the outer table: a pasted <title> or preheader shows up as text in the mail.
 Refuses images Gmail would lose (local paths) or attach (data: URIs), and dead image links.
 """
+import html as entities
 import re
 import subprocess
 import sys
 import urllib.request
 
 args = [a for a in sys.argv[1:] if a != "--check"]
-if len(args) != 1:
+fields = dict(a.split("=", 1) for a in args[1:] if "=" in a)
+if not args or len(fields) != len(args) - 1:
     sys.exit(__doc__)
 
 html = open(args[0], encoding="utf-8").read()
+for key, value in fields.items():
+    if "{{" + key + "}}" not in html:
+        sys.exit(f"Not copied: the mail has no {{{{{key}}}}}")
+    html = html.replace("{{" + key + "}}", entities.escape(value))
 html = html[html.index("<table"):html.rindex("</table>") + len("</table>")]
 html = re.sub(r"<!--.*?-->", "", html, flags=re.S)
 
 images = sorted(set(re.findall(r'<img[^>]*?\ssrc="([^"]+)"', html)))
-problems = []
+problems = [f"not filled in: {field}" for field in sorted(set(re.findall(r"{{\w+}}", html)))]
 for src in images:
     if not src.startswith("https://"):
         problems.append(f"not a public link: {src[:80]}")
