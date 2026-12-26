@@ -21,7 +21,7 @@ He gives the poster and the PR text. The PR text is the only source of facts. Ch
 3. **Images, by GPT 6 Luna** (`imagegen` skill). Two or three pieces: a top band, a small emblem, a bottom band. Give it the poster to match, and ask for a flat green background, then transparency. Remove leftover haze and green edges, resize to twice the display size, and view each one on dark and on white.
 4. **Build** in the layout below.
 5. **Check** at 390px wide with `<style>` removed. Show Anuraj a screenshot.
-6. **Publish the images.** Commit them, push the branch to the `myfork` remote, and use `https://cdn.jsdelivr.net/gh/Anuraj-dev/sundarbans_email_template@<commit>/assets/<file>`. A push needs his go-ahead, so ask when you show the screenshot. The fork must stay public, because sent mails keep loading from it.
+6. **Publish the images.** Commit them, push the branch to the `myfork` remote, and use `https://cdn.jsdelivr.net/gh/Anuraj-dev/sundarbans_email_template@<commit>/assets/<file>`. jsDelivr returns 403 for any commit over 50 MB, and the full repo is now past that, so pin to a commit on a separate `assets/<mail>` branch that holds only that mail's images. A push needs his go-ahead, so ask when you show the screenshot. The fork must stay public, because sent mails keep loading from it.
 7. **Copy** with `python3 scripts/copy-mail.py <file>`. It takes the place of whatever is on his clipboard, so run it when he asks for the mail.
 8. **Test** with the steps in `lessons.md` before the group send.
 
@@ -54,6 +54,7 @@ Say each fact once near the button. Anuraj removed the "Status" and "Started" ro
 ## Links
 
 - **Register:** the event's share link, `https://sundarbans.iitmbs.org/#/lounge?view=events&register=<event id>`. It opens the form after sign-in.
+- **PAN BS mail:** `https://sundarbans.iitmbs.org/#/events?event=<event id>`. It opens the public event page without sign-in; the lounge link asks students of other houses to log in.
 - **Join live:** `https://sundarbans.iitmbs.org/#/lounge?room=live`. It opens the Live tab, which shows "Join on Meet" from 15 minutes before the start, and only if the event has a Meet link in admin. With a Meet link from Anuraj, the button can open Meet directly.
 
 ## Not confirmed yet
