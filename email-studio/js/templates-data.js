@@ -9,7 +9,7 @@ window.SUNDARBANS_STUDIO_DATA = {
     "institution": "IIT Madras BS Degree",
     "motto": "Learn · Grow · Lead",
     "tagline": "Every message deserves a thoughtful design.",
-    "total_templates": 187,
+    "total_templates": 188,
     "total_categories": 13,
     "featured_count": 13
   },
@@ -19,7 +19,7 @@ window.SUNDARBANS_STUDIO_DATA = {
       "name": "Events & Gatherings",
       "icon": "calendar",
       "description": "House competitions, cultural nights, open mics, and meetups",
-      "count": 66
+      "count": 67
     },
     {
       "slug": "invitations",
@@ -108,24 +108,46 @@ window.SUNDARBANS_STUDIO_DATA = {
   ],
   "templates": [
     {
+      "id": "out-of-syllabus-tadatmananda-reminder",
+      "title": "He was a computer engineer and now he is a monk. Meet him live...",
+      "category": "events",
+      "subcategory": null,
+      "description": "Registration is open to all IIT Madras BS students until the session begins.",
+      "file": "../events/out-of-syllabus-tadatmananda-reminder.html",
+      "raw_path": "events/out-of-syllabus-tadatmananda-reminder.html",
+      "filesize_bytes": 13109,
+      "filesize_formatted": "12.8 KB",
+      "date": "2026-12-26",
+      "date_formatted": "26 Dec 2026",
+      "timestamp": 1798299559,
+      "header_pattern": "Custom / Campaign",
+      "theme": "Dark Theme",
+      "keywords": [
+        "events",
+        "he was a computer engineer and now he is a monk. meet him live...",
+        "out of syllabus tadatmananda reminder"
+      ],
+      "featured": false
+    },
+    {
       "id": "out-of-syllabus-tadatmananda",
-      "title": "Swami Tadatmananda live on Monday at 7 PM IST",
+      "title": "Why did a computer engineer become a monk? Meet Swami Tadatman...",
       "category": "events",
       "subcategory": null,
       "description": "From computer engineer to monk and Vedanta teacher. Open to all IIT Madras BS students.",
       "file": "../events/out-of-syllabus-tadatmananda.html",
       "raw_path": "events/out-of-syllabus-tadatmananda.html",
-      "filesize_bytes": 13287,
+      "filesize_bytes": 13359,
       "filesize_formatted": "13.0 KB",
       "date": "2026-12-26",
       "date_formatted": "26 Dec 2026",
-      "timestamp": 1798296684,
+      "timestamp": 1798299552,
       "header_pattern": "Custom / Campaign",
       "theme": "Dark Theme",
       "keywords": [
         "events",
         "out of syllabus tadatmananda",
-        "swami tadatmananda live on monday at 7 pm ist"
+        "why did a computer engineer become a monk? meet swami tadatman..."
       ],
       "featured": false
     },
